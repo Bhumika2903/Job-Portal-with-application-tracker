@@ -31,7 +31,7 @@ To get a local copy up and running follow these simple steps.
 
 1. Clone the repo:
    ```sh
-   git clone https://github.com/pnkjdhondiyal/react_job_portal
+   git clone https://github.com/Bhumika2903/Job-Portal-with-application-tracker
    ```
 2. Install NPM packages:
 
